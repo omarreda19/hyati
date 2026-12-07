@@ -1,0 +1,21 @@
+{
+  "id": "./index2.html",
+  "name": "حياتي - تنظيم يومك",
+  "short_name": "حياتي",
+  "description": "نظّم يومك، عباداتك، أهدافك ومصاريفك في مكان واحد.",
+  "lang": "ar",
+  "dir": "rtl",
+  "start_url": "./index2.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f4f6f3",
+  "theme_color": "#064e3b",
+  "icons": [
+    {
+      "src": "app-icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
